@@ -1,4 +1,4 @@
-# Fair Tontine Toolbox
+# Equitable Tontine Toolbox
 
 Jupyter notebooks that price equitable participation rates (π) for mixed-cohort retirement tontines, with visuals and simulations built on Milevsky & Salisbury (2016).
 

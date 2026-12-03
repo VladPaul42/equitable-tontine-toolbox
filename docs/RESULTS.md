@@ -1,6 +1,6 @@
 # Plot gallery
 
-Pre-rendered outputs from the Fair Tontine Toolbox notebooks. Highlight plots also appear on the [README](../README.md).
+Pre-rendered outputs from the Equitable Tontine Toolbox notebooks. Highlight plots also appear on the [README](../README.md).
 
 ## Mortality inputs
 
